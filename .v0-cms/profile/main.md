@@ -1,9 +1,12 @@
 ---
 name: Alex Morgan
-headline: IT Infrastructure & Security Engineer applying AI to keep systems running
+headline: 'Demo résumé: IT Infrastructure & Security Engineer applying AI to keep systems running'
 location: Toronto, Canada
-availability: Open to infrastructure, security and applied AI roles
+availability: Fictional sample profile · Portfolio template
 summary: >-
+  This is a fictional sample résumé. All experience, degrees, certifications and
+  achievements below are illustrative, not the creator’s qualifications.
+
   I build and secure the infrastructure people rely on every day. Over the past
   eight years I have moved from the help desk to designing hybrid networks,
   hardening endpoints and shipping machine-learning tools that cut incident
